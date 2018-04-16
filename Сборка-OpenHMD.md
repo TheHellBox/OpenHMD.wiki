@@ -22,6 +22,4 @@ sudo make install
 ```
 cmake .
 make
-
 ```
-'''
