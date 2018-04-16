@@ -19,7 +19,9 @@ sudo make install
 # Используя CMake:
 
 Используя CMake вы можете включать или выключать драйвера для сборки OpenHMD. На данный момент доступны драйверы: **OPENHMD_DRIVER_OCULUS_RIFT, OPENHMD_DRIVER_DEEPOON, OPENHMD_DRIVER_WMR, OPENHMD_DRIVER_PSVR, OPENHMD_DRIVER_HTC_VIVE, OPENHMD_DRIVER_NOLO, OPENHMD_DRIVER_EXTERNAL** и еще **OPENHMD_DRIVER_ANDROID**. Они могут быть включены или выключены добавлением **-DDRIVER_OF_CHOICE=ON** после команды **cmake** (Или используя **cmake-gui**)
-'''
+```
 cmake .
 make
+
+```
 '''
